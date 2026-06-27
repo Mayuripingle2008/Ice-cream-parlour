@@ -1,0 +1,72 @@
+/* Navbar */
+.navbar {
+  background: linear-gradient(135deg, #cd1a56, #f01f68);
+  padding: 15px 30px;
+  min-height: 130px;
+  position: relative;
+}
+
+/* Top Title */
+.brand-title {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 2.2rem;
+  font-style: italic;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Logo */
+.logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Navbar Content */
+.navbar-collapse {
+  margin-top: 45px;
+  display: flex !important;
+  align-items: center;
+}
+
+/* Menu Center */
+.navbar-nav {
+  flex: 1;
+  justify-content: center;
+  display: flex;
+  gap: 25px;
+}
+
+/* Links */
+.nav-link {
+  color: white !important;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #fff3b0 !important;
+}
+
+/* Right Side */
+.d-flex {
+  margin-left: auto;
+}
+
+.cart-icon,
+.user-icon {
+  color: white;
+  text-decoration: none;
+}
+
+/* Search Box */
+.search-box {
+  width: 220px;
+  border-radius: 25px;
+}
